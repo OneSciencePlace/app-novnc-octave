@@ -1,0 +1,8 @@
+# The Ubuntu 26.04 packages this desktop installs, by name; '#' starts a
+# comment. To make your own app, put your program's packages here.
+octave
+fonts-freefont-otf  # the fonts Octave's plots are drawn with
+octave-doc          # Octave's manual, for Help > Documentation
+libqt6sql6-sqlite   # which the documentation browser needs
+libopenblas0        # a fast BLAS for Octave's matrix operations
+ghostscript         # for print to PDF and EPS

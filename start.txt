@@ -1,0 +1,3 @@
+# The programs the desktop starts at every session, one per line, and puts in
+# its menu. To make your own app, put your program's command here.
+octave --gui

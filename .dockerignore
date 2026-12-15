@@ -1,0 +1,16 @@
+# What `COPY . /tmp/osp/` leaves out: only apt.txt, start.txt and the hook
+# folders are read from there.
+.git
+.github
+.gitignore
+.dockerignore
+Dockerfile
+README.md
+OVERVIEW.md
+# Documentation only: never part of the image.
+docs/
+*.sif
+out/
+results/
+# Local notes for Claude sessions, never committed (listed in .git/info/exclude).
+CLAUDE.md
