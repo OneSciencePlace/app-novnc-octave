@@ -42,6 +42,8 @@ press Ctrl+C, or log out of the desktop.
 - **The desktop menu** opens with a click on the desktop's background, or a
   right click (on a Mac, Control and a click) on the bar at the bottom. It has
   Octave, a terminal and **Log out**, which ends the session.
+- **The box at the bottom right** shows the session's time left, amber with
+  10 minutes left and red with 2; its **End session** also ends the session.
 - **Closing the tab does not end the session.** Open the same link again and
   your windows are where you left them.
 - **Save your work in the working directory.** The home directory, where

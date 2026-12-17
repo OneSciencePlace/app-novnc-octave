@@ -4,7 +4,7 @@
 #
 # The base: app-novnc, pinned by its version and the Docker image's digest.
 # A newer app-novnc reaches this app when this line names it.
-FROM ghcr.io/onescienceplace/app-novnc:1.1.1@sha256:82cb3946a2c6a32cd1c1473f5bd7f5291071cbe3a781751e5a2709466ffe7fbb
+FROM ghcr.io/onescienceplace/app-novnc:1.2.0@sha256:06feceeb7d675de4a49518b1b8fce29a9d31f73840d8835aea721d71ae29e1bb
 
 COPY . /tmp/osp/
 RUN /app/osp/install.sh /tmp/osp

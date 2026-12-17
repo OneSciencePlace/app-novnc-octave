@@ -39,5 +39,6 @@ Octave Forge packages are not included.
 
 Open the link the gateway gives you. Save your work in the working directory
 Octave opens in: the home directory starts empty in every session. To end the
-session, choose **Log out** in the desktop menu (a click on the desktop's
-background, or a right click on the bar at the bottom).
+session, choose **End session** in the box at the bottom right, which also
+shows the time left, or **Log out** in the desktop menu (a click on the
+desktop's background, or a right click on the bar at the bottom).
